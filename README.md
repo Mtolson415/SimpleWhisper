@@ -105,3 +105,7 @@ Recognition can mishear or hallucinate. Review text before sending.
 - [Repository map](docs/REPOSITORIES.md) · [Maintainer handoff](HANDOFF.md)
 
 Maintained by [Michael Tolson](https://github.com/Mtolson415). Original source is [MIT licensed](LICENSE). Dependencies retain their upstream licenses; weights are not bundled. [Third-party notices](THIRD_PARTY_NOTICES.md).
+
+## Publication maintenance — 2026-11-15
+
+Public documentation was generalized to separate reusable project information from owner-specific operational context. Private handoffs retain necessary continuity. Review future public changes for personal identifiers, device inventory and private repository names. Earlier Git revisions are unchanged.

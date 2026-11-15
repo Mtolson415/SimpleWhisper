@@ -2,7 +2,7 @@
 
 ## Findings and decisions
 
-The previous README mixed onboarding with dated development evidence and superseded interface descriptions. The only hosted release was v0.2.0 while source/builds were 0.5.2. The portable packager copied Markdown but had no provision for graphics or separate notices. Owner-private notes contained stale relative links and current/historical dictation descriptions mixed together.
+The previous README mixed onboarding with dated development evidence and superseded interface descriptions. The only hosted release was v0.2.0 while source/builds were 0.5.2. The portable packager copied Markdown but had no provision for graphics or separate notices. Maintainer records required clearer separation of current and historical behavior.
 
 The revision makes the GitHub repository the program page: illustrated introduction, useful badges, prominent version-specific download/setup/help links, feature table, expandable explanations and a Mermaid architecture diagram. GitHub does not run arbitrary JavaScript in README content; interactive elements use supported native rendering. The graphic is explicitly an illustration with synthetic text, not a screenshot or a fabricated performance result. No upstream artwork was copied.
 

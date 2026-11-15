@@ -45,7 +45,7 @@ LocalAppData/LocalWhisperDictation/settings.json stores only microphone/model/ac
 
 ## Troubleshooting
 
-The desktop launcher displays its checklist while Docker and both speech services prepare. A prior restart took about 30 seconds; cold Docker starts may take longer. If no checklist appears, reinstall the shortcut with `Install-Shortcuts.ps1` and check organization script policies. If a step fails, read the selectable details in the checklist. This application uses local Docker inference and has no Supabase dependency.
+The desktop launcher displays its checklist while Docker and both speech services prepare. Cold Docker starts can take longer. If no checklist appears, reinstall the shortcut with `Install-Shortcuts.ps1` and check organization script policies. If a step fails, read the selectable details in the checklist. This application uses local Docker inference and has no Supabase dependency.
 
 | Symptom | Check |
 |---|---|
@@ -84,4 +84,4 @@ The latest direction requires no dictation-owned background processes after exit
 
 Packaged normal/forced-exit cleanup and close/reopen checks passed. General OS failure, a stopped Docker daemon or a forcibly killed cleanup helper cannot be guaranteed away; cleanup failures are not reported as success.
 
-Packaged lifecycle acceptance uses DICTATION_LIFECYCLE_TEST=1 with unittest discover -s tests -p test_packaged_lifecycle.py. It starts the current package twice, opens no microphone, closes only its own window in the normal case and terminates only its own process in the forced case. Both cases verified no running dictation containers or project helper processes and preservation of unrelated container IDs. The inherited singleton guard and launcher wait also prevent a new owner from starting while prior cleanup is finishing. The installer removes the old resident Startup watcher; final installed state is closed with no dictation-owned services running.
+Packaged lifecycle acceptance uses DICTATION_LIFECYCLE_TEST=1 with unittest discover -s tests -p test_packaged_lifecycle.py. It starts the current package twice, opens no microphone, closes only its own window in the normal case and terminates only its own process in the forced case. Both cases verified no running dictation containers or project helper processes and preservation of unrelated container IDs. The inherited singleton guard and launcher wait also prevent a new owner from starting while prior cleanup is finishing. The installer removes the old resident Startup watcher. Recorded acceptance verified no remaining owned services in its test environment.
