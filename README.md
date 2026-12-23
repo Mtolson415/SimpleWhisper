@@ -7,7 +7,7 @@
 **Local voice dictation for Windows. A floating microphone switch that stays out of your way.**
 
 [![Tests](https://github.com/Mtolson415/SimpleWhisper/actions/workflows/test.yml/badge.svg)](https://github.com/Mtolson415/SimpleWhisper/actions/workflows/test.yml)
-[![Release](https://img.shields.io/github/v/release/Mtolson415/local-whisper-dictation)](https://github.com/Mtolson415/SimpleWhisper/releases)
+[![Release](https://img.shields.io/github/v/release/Mtolson415/SimpleWhisper)](https://github.com/Mtolson415/SimpleWhisper/releases)
 [![MIT](https://img.shields.io/badge/license-MIT-60a5fa)](LICENSE)
 [![Windows 11 x64](https://img.shields.io/badge/platform-Windows_11_x64-7dd3fc)](docs/GETTING-STARTED.md)
 
@@ -109,3 +109,7 @@ Maintained by [Michael Tolson](https://github.com/Mtolson415). Original source i
 ## Publication maintenance — 2026-11-15
 
 Public documentation was generalized to separate reusable project information from owner-specific operational context. Private handoffs retain necessary continuity. Review future public changes for personal identifiers, device inventory and private repository names. Earlier Git revisions are unchanged.
+
+---
+
+[Michael Tolson](https://github.com/Mtolson415) · [Portfolio](https://miketolson.com/)
